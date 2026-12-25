@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "itz_dila_client",
+  "version": "${version}",
+  "name": "itz_dila_client",
+  "description": "Client-side HUD mod showing itz_dila_client in red and live FPS.",
+  "authors": ["itz_dila"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.itzdila.client.ItzDilaClient"]
+  },
+  "mixins": ["itz_dila_client.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.4"
+  }
+}
